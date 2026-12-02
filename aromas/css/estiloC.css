@@ -1,0 +1,305 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #050d08;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+       .titulo-contato {
+            background-color: #06452c;
+            text-align: center;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 8px;
+            font-family: Georgia, serif;
+        }
+
+       .menu {
+    background-color: #06452c;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#imgBanner {
+    position: absolute;
+    left: 15px;
+}
+
+#imgBanner img {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+         a {  /* */ 
+            display: inline-block;
+            margin-right: 15px;
+            margin-left: 15px;
+        }
+
+        nav a {
+            margin: 0 20px;
+        }
+
+        a:visited {
+    color: white;
+    }
+
+        a:hover {
+            color: #00a66a;
+            text-decoration: underline;
+        }
+
+
+        .titulo-contato h2 {
+            font-size: 20px;
+            margin-bottom: 3px;
+        }
+
+        .titulo-contato p {
+            font-size: 15px;
+        }
+
+        .area-contato {
+            min-height: 350px;
+            padding: 35px 20px 45px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .formulario {
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .campo {
+            display: flex;
+            align-items: center;
+            border: 1px solid #00a66a;
+            border-radius: 13px;
+            padding: 0 15px;
+            min-height: 43px;
+        }
+
+        .campo span {
+            font-size: 19px;
+            width: 30px;
+        }
+
+        .campo input,
+        .campo textarea {
+            background: transparent;
+            border: none;
+            outline: none;
+            color: white;
+            width: 100%;
+            padding: 10px;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+        }
+
+        .campo input::placeholder,
+        .campo textarea::placeholder {
+            color: #c5c5c5;
+        }
+
+        .campo-mensagem {
+            min-height: 85px;
+            align-items: flex-start;
+        }
+
+        .campo-mensagem span {
+            padding-top: 10px;
+        }
+
+        .campo textarea {
+            resize: vertical;
+            min-height: 65px;
+        }
+
+        .botao-enviar {
+            background: linear-gradient(to right, #008052, #00603e);
+            border: none;
+            border-radius: 25px;
+            padding: 12px;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .botao-enviar:hover {
+            background: #009966;
+        }
+
+        .resultado {
+            text-align: center;
+            color: #00d68a;
+            font-size: 14px;
+            padding: 5px;
+        }
+
+        @media (max-width: 600px) {
+            .titulo-contato h2 {
+                font-size: 17px;
+            }
+
+            .titulo-contato p {
+                font-size: 12px;
+            }
+
+            .area-contato {
+                padding: 30px 15px;
+            }
+        }
+.mensagem-sucesso {
+    display: none;
+    background-color: #06452c;
+    border: 1px solid #00a66a;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto 15px;
+    width: 100%;
+    max-width: 800px;
+    font-size: 14px;
+}
+
+.mensagem-sucesso span {
+    color: #4ade80;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* NAVBAR ESTRITAMENTE EM UMA ÚNICA LINHA */
+.navbar {
+    background-color: var(--green-primary);
+    height: 64px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 12px;
+}
+
+/* ESPAÇO DA LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+.brand-sub {
+    font-size: 0.65rem;
+    color: #d4e3d8;
+}
+
+/* LINKS DO MENU EM LINHA ÚNICA */
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 16px;
+}
+
+.nav-links a {
+    font-size: 0.82rem;
+    font-weight: 400;
+    color: var(--text-white);
+    white-space: nowrap;
+    transition: color 0.2s;
+    cursor: pointer;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #a3d9b1;
+    font-weight: 600;
+}
+
+/* ÍCONES DA DIREITA */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.nav-icons button {
+    background: none;
+    border: none;
+    color: var(--text-white);
+    font-size: 1rem;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.nav-icons button:hover {
+    color: #a3d9b1;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background-color: var(--green-light);
+    color: white;
+    font-size: 0.62rem;
+    font-weight: bold;
+    padding: 1px 5px;
+    border-radius: 50%;
+}

@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estiloC.css">
+    <title>Contato - Aroma de Minas</title>
+</head>
+<body>
+<div class="menu">
+    
+<div id="imgBanner">
+    <img src="imagens/Banner Elegante Aroma de Minas.png" alt="banner do comercio Aroma de Minas">
+    </div>
+
+    <a href="paginaproduto.html">Página Inicial </a>  
+    <a href="paginaproduto.html#corpo">Produtos de Corpo</a>
+    <a href="cabelo.html">Produtos de Cabelo</a>
+    <a href="paginaproduto.html#aromas">Aromas</a>
+    <a href="maisvendido.html">Mais Vendidos</a>
+    <a href="presente.html">Sugestão de Presentes</a>
+    <a href="contato.html">Contato</a>
+
+    </div>
+
+    <div class="titulo-contato">
+        <h2>Fale Conosco!</h2>
+        <p>Estamos aqui para te ajudar! Envie-nos sua mensagem e tiramos suas dúvidas</p>
+    </div>
+
+    <section class="area-contato">
+
+        <form class="formulario" method="POST" action="salvarContato.jsp">
+
+            <div class="campo">
+                <span>👤</span>
+                <input type="text" name="nome"
+                    placeholder="Nome completo"
+                    maxlength="100" required>
+            </div>
+
+            <div class="campo">
+                <span>📞</span>
+                <input type="tel" name="telefone"
+                    placeholder="Telefone"
+                    maxlength="20" required>
+            </div>
+
+            <div class="campo">
+                <span>✉️</span>
+                <input type="email" name="email"
+                    placeholder="email"
+                    maxlength="100" required>
+            </div>
+
+            <div class="campo campo-mensagem">
+                <span>💬</span>
+                <textarea name="mensagem"
+                    placeholder="Mensagem"
+                    maxlength="500" required></textarea>
+            </div>
+
+            <button type="submit" class="botao-enviar">
+                Enviar Mensagem ➤
+            </button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>

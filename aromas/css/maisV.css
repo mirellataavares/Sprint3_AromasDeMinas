@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #064447;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 13px;
+}
+
+.banner img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.titulo {
+    color: green;
+    text-align: center;
+    margin: 20px;
+    font-size: 22px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 20px;
+}
+
+.produto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.produto p {
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.estrelas {
+    color: #3498db;
+    margin: 10px 0;
+}
+
+button {
+    background-color: green;
+    color: white;
+    border: 1px solid #8ac28a;
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+footer {
+    background-color: #111;
+    padding: 30px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* RODAPÉ */
+.footer {
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 1px solid #262626;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-logo-box {
+    background-color: #ffffff;
+    width: 110px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    color: var(--green-primary);
+    font-weight: bold;
+    text-align: center;
+    font-size: 0.85rem;
+    padding: 10px;
+}
+
+.footer-logo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.footer-about p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+}
+
+.footer-links a:hover {
+    color: var(--green-light);
+}
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-social h4 {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.social-box {
+    background-color: #ffffff;
+    display: flex;
+    width: 220px;
+    justify-content: space-around;
+    padding: 12px 0;
+}
+
+.social-box a {
+    color: #141414;
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.social-box a:hover {
+    color: var(--green-primary);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}

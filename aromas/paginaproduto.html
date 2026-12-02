@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma de Minas - Cosméticos Artesanais e Naturais</title>
+    <!-- Ícones via FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Link para o arquivo CSS separado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO / NAVBAR EM UMA ÚNICA LINHA -->
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- MARCA / LOGO -->
+            <a onclick="abrirPagina('inicio')" class="logo">
+                <img src="imagens/Captura de tela 2026-11-17 182314.png" alt="Aroma de Minas" class="logo-img"> 
+                <div class="logo-text">
+                    <span class="brand-name">Aroma de Minas</span>
+                    <span class="brand-sub">Cosméticos & Aromas</span>
+                </div>
+            </a>
+
+            <!-- LINKS DE NAVEGAÇÃO EM UMA ÚNICA LINHA -->
+            <nav class="nav-links">
+                <a onclick="abrirPagina('inicio')" id="menu-inicio" class="active">Página Inicial</a>
+                <a onclick="abrirPagina('corpo')" id="menu-corpo">Produtos de Corpo</a>
+                <a href="cabelo.html">Produtos de Cabelo</a>
+                <a onclick="abrirPagina('aromas')" id="menu-aromas">Aromas</a>
+                <a href="maisvendido.html">Mais Vendidos</a>
+                <a href="presente.html">Sugestão de Presentes</a>
+               <a href="contato.html">Contato</a>
+            </nav>
+
+            <!-- ÍCONES DA DIREITA -->
+            <div class="nav-icons">
+                <button aria-label="Pesquisar"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button aria-label="Minha Conta"><i class="fa-regular fa-user"></i></button>
+                <button aria-label="Sacola" class="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="sacola-contador">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         PÁGINA 1: PÁGINA INICIAL
+         ========================================================= -->
+    <div id="pagina-inicio" class="page-view active-page">
+        <!-- BANNER PRINCIPAL (HERO) -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-banner">
+                    <div class="hero-text">
+                        <h1>Cuide de você!</h1>
+                        <p class="hero-subtitle">Sabonetes artesanais e naturais Aroma de Minas.</p>
+                        <p class="hero-small">Produzidos com carinho. A partir de R$ 18,00.</p>
+                        <a href="#mais-vendidos" class="btn-banner">Confira os Produtos</a>
+                        <span class="hero-handle">@aromademinasoficial</span>
+                    </div>
+                    <div class="hero-image">
+                        <img src="imagens/Captura de tela 2026-11-27 213830.png" alt="Sabonetes Artesanais">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: OS MAIS VENDIDOS -->
+        <section id="mais-vendidos" class="products-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Os Mais Vendidos</h2>
+                    <p>Conheça nossos produtos mais populares. Cosméticos naturais e orgânicos.</p>
+                    <div class="ver-todos-wrapper">
+                        <a href="#" class="ver-todos">Ver todos os mais vendidos</a>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Produto 1 -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-18 190810.png" alt="Sabonete de Cúrcuma">
+                        </div>
+                        <h3>Sabonete de Cúrcuma Calmante Para Peles Sensíveis Aroma de Minas</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 24,90</span>
+                            <span class="installments">ou até 2x de R$ 12,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Produto 2 -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-18 190237.png" alt="Sabonete de Argila Vermelha">
+                        </div>
+                        <h3>Sabonete de Argila Vermelha com Rosas Aroma de Minas</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 22,90</span>
+                            <span class="installments">ou até 2x de R$ 11,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Produto 3 -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-27 215439.png" alt="Geleia de Banho Esfoliante">
+                        </div>
+                        <h3>Geleia de Banho Esfoliante Nutritiva Aroma de Minas 200ml</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 28,90</span>
+                            <span class="installments">ou até 2x de R$ 14,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: DESTAQUES (2 COLUNAS) -->
+        <section class="featured-section">
+            <div class="container">
+                <div class="featured-grid">
+                    <!-- Destaque 1 -->
+                    <article class="featured-card">
+                        <div class="featured-img">
+                            <img src="imagens/Captura de tela 2026-11-17 000457.png" alt="Kit Shampoo + Condicionador Sólido">
+                        </div>
+                        <h3>Kit Shampoo + Condicionador Sólido Natural Aroma de Minas</h3>
+                        <p>Cuidado capilar completo, sustentável e livre de plástico. Formulado com extratos naturais e camomila, o Shampoo Sólido limpa suavemente sem ressecar, enquanto o Condicionador Sólido hidrata, sela os fios e garante maciez absoluta. Econômicos e perfeitos para o dia a dia ou viagens, vêm acompanhados de embalagem ecológica em papel kraft e trazem a pureza artesanal de Minas direto para o seu banho.</p>
+                        <button class="btn-solid" onclick="adicionarSacola()">Compre agora</button>
+                    </article>
+
+                    <!-- Destaque 2 -->
+                    <article class="featured-card">
+                        <div class="featured-img">
+                            <img src="imagens/Captura de tela 2026-11-17 002754.png" alt="Creme Relaxante Artesanal Mentol e Cânfora">
+                        </div>
+                        <h3>Creme Relaxante Artesanal Mentol + Cânfora Aroma de Minas (140g)</h3>
+                        <p>Alívio imediato e sensação refrescante para o corpo cansado. Formulado artesanalmente com mentol e cânfora, este creme proporciona conforto muscular, ativa a circulação e devolve a leveza após um dia longo ou prática de atividades físicas. Textura de rápida absorção que hidrata enquanto relaxa.</p>
+                        <button class="btn-solid" onclick="adicionarSacola()">Compre agora</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: MELHORES AROMAS PARA SUA CASA -->
+        <section class="products-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Confira os Melhores Aromas para sua Casa</h2>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Vela 1 -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 002651.png" alt="Vela Perfumada de Lavanda">
+                        </div>
+                        <h3>Vela Perfumada Relaxante de Lavanda Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 34,90</span>
+                            <span class="installments">ou até 2x de R$ 17,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Vela 2 -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 002754.png" alt="Vela Aconchegante de Baunilha">
+                        </div>
+                        <h3>Vela Aconchegante de Baunilha Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 34,90</span>
+                            <span class="installments">ou até 2x de R$ 17,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Vela 3 -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 002842.png" alt="Vela Envolvente de Cereja e Avelã">
+                        </div>
+                        <h3>Vela Envolvente Sensual de Cereja e Avelã Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 34,90</span>
+                            <span class="installments">ou até 2x de R$ 17,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- =========================================================
+         PÁGINA 2: PRODUTOS DE CORPO
+         ========================================================= -->
+    <div id="pagina-corpo" class="page-view">
+        <!-- BANNER SABONETE DE ARGILA VERMELHA COM ROSAS -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="corpo-banner">
+                    <div class="corpo-banner-text">
+                        <h1>Sabonete de Argila<br>Vermelha com Rosas</h1>
+                        <p>Cuidado diário e natural para a sua pele.<br>A suavidade das rosas e a força da argila vermelha na sua rotina de bem-estar.</p>
+                        <a href="#catalogo-corpo" class="btn-corpo-banner">Garanta o Seu</a>
+                    </div>
+                    <div class="corpo-banner-img">
+                        <img src="imagens/Captura de tela 2026-11-18 190237.png" alt="Sabonete de Argila Vermelha com Rosas">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATÁLOGO DE PRODUTOS DE CORPO (6 SABONETES) -->
+        <section id="catalogo-corpo" class="products-section">
+            <div class="container">
+                <div class="products-grid">
+                    <!-- Sabonete 1: Argila Verde -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-18 190856.png" alt="Sabonete de Argila Verde Natural">
+                        </div>
+                        <h3>Sabonete de Argila Verde Natural Aroma de Minas 100g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 20,00</span>
+                            <span class="installments">ou até 2x de R$ 10,00</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Sabonete 2: Argila Roxa -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-18 191038.png" alt="Sabonete de Argila Roxa Natural">
+                        </div>
+                        <h3>Sabonete de Argila Roxa Natural Aroma de Minas 100g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 19,00</span>
+                            <span class="installments">ou até 2x de R$ 9,50</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Sabonete 3: Mousse de Maracujá -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-18 191015.png" alt="Sabonete Mousse de Maracujá">
+                        </div>
+                        <h3>Sabonete Mousse de Maracujá Aroma de Minas 100g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 18,00</span>
+                            <span class="installments">ou até 2x de R$ 9,00</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Sabonete 4: Argila Preta -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-18 193908.png" alt="Sabonete de Argila Preta Natural">
+                        </div>
+                        <h3>Sabonete de Argila Preta Natural Aroma de Minas 100g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 21,50</span>
+                            <span class="installments">ou até 2x de R$ 10,75</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Sabonete 5: Dolomita -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-18 193941.png" alt="Sabonete de Dolomita Natural">
+                        </div>
+                        <h3>Sabonete de Dolomita Natural Aroma de Minas 100g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 24,00</span>
+                            <span class="installments">ou até 2x de R$ 12,00</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Sabonete 6: Argila Vermelha com Rosas -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-18 190237.png" alt="Sabonete de Argila Vermelha com Rosas">
+                        </div>
+                        <h3>Sabonete de Argila Vermelha com Rosas Aroma de Minas 100g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 22,90</span>
+                            <span class="installments">ou até 2x de R$ 11,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- =========================================================
+         PÁGINA 3: AROMAS
+         ========================================================= -->
+    <div id="pagina-aromas" class="page-view">
+        <!-- BANNER VELA ARTESANAL DE LAVANDA -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="aromas-banner">
+                    <div class="aromas-banner-text">
+                        <h1>Vela Artesanal<br>de Lavanda</h1>
+                        <p>Tranquilidade e frescor para os seus rituais diários.<br>A essência natural e a tradição da nossa terra.</p>
+                        <a href="#catalogo-velas" class="btn-aromas-banner">Garanta a Sua<br>Comprar Agora</a>
+                    </div>
+                    <div class="aromas-banner-img">
+                        <img src="imagens/Captura de tela 2026-11-17 002651.png" alt="Vela Artesanal de Lavanda">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATÁLOGO COMPLETO DE VELAS (6 PRODUTOS) -->
+        <section id="catalogo-velas" class="products-section">
+            <div class="container">
+                <div class="products-grid">
+                    <!-- Vela 1: Lavanda -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 002651.png" alt="Vela Perfumada Relaxante de Lavanda">
+                        </div>
+                        <h3>Vela Perfumada Relaxante de Lavanda Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 34,90</span>
+                            <span class="installments">ou até 2x de R$ 17,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Vela 2: Baunilha -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 002754.png" alt="Vela Aconchegante de Baunilha">
+                        </div>
+                        <h3>Vela Aconchegante de Baunilha Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 34,90</span>
+                            <span class="installments">ou até 2x de R$ 17,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Vela 3: Cereja e Avelã -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 002842.png" alt="Vela Perfumada Envolvente de Cereja e Avelã">
+                        </div>
+                        <h3>Vela Perfumada Envolvente de Cereja e Avelã Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 34,90</span>
+                            <span class="installments">ou até 2x de R$ 17,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Vela 4: Flor de Cerejeira -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 191029.png" alt="Vela Perfumada Delicada de Flor de Cerejeira">
+                        </div>
+                        <h3>Vela Perfumada Delicada de Flor de Cerejeira Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 41,90</span>
+                            <span class="installments">ou até 2x de R$ 20,95</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Vela 5: Capim-Limão -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 191214.png" alt="Vela Perfumada Refrescante de Capim-Limão">
+                        </div>
+                        <h3>Vela Perfumada Refrescante de Capim-Limão Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 38,50</span>
+                            <span class="installments">ou até 2x de R$ 19,25</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+
+                    <!-- Vela 6: Chá Branco -->
+                    <article class="product-card">
+                        <div class="product-img">
+                            <img src="imagens/Captura de tela 2026-11-17 191415.png" alt="Vela Perfumada Suave de Chá Branco">
+                        </div>
+                        <h3>Vela Perfumada Suave de Chá Branco Aroma de Minas 140g</h3>
+                        <div class="stars">
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price-box">
+                            <span class="price">R$ 28,90</span>
+                            <span class="installments">ou até 2x de R$ 14,45</span>
+                        </div>
+                        <button class="btn-outline" onclick="adicionarSacola()">Adicionar à sacola</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </div>
+
+<footer>
+    Todos os direitos reservados 2026
+            © Aroma de Minas
+</footer>
+
+    <!-- Link para o arquivo JavaScript separado -->
+    <script src="js/script.js"></script>
+</body>
+</html>
